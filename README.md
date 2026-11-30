@@ -1,1 +1,1 @@
-# semantic-router-mlp
+# semantic-router-copilot
